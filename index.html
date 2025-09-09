@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>라이벌(RIVALS) - 프로토타입</title>
+    <link rel="stylesheet" href="src/css/game.css">
+    <link rel="stylesheet" href="src/css/ui.css">
+    <link rel="stylesheet" href="src/css/screens.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="ui">
+            <div class="playerInfo">
+                <div class="playerName" style="color: #4a90e2;">플레이어 1</div>
+                <div class="hpBar">
+                    <div class="hpFill" id="p1HpBar" style="width: 100%;"></div>
+                    <div class="hpText" id="p1HpText">150 / 150</div>
+                </div>
+                <div style="font-size: 12px; margin-top: 5px;">킬: <span id="p1Kills">0</span></div>
+            </div>
+            <div class="playerInfo">
+                <div class="playerName" style="color: #e74c3c;">플레이어 2</div>
+                <div class="hpBar">
+                    <div class="hpFill" id="p2HpBar" style="width: 100%; background: linear-gradient(90deg, #e74c3c, #c0392b);"></div>
+                    <div class="hpText" id="p2HpText">150 / 150</div>
+                </div>
+                <div style="font-size: 12px; margin-top: 5px;">킬: <span id="p2Kills">0</span></div>
+            </div>
+        </div>
+        
+        <div id="killFeed"></div>
+        
+        <div id="startScreen">
+            <h1>🗡️ 라이벌(RIVALS) 🗡️</h1>
+            <p style="margin-bottom: 20px;">2인 대전 프로토타입</p>
+            <button onclick="startGame()">게임 시작</button>
+            <div style="margin-top: 20px; font-size: 14px;">
+                <p>🎯 백스탭(뒤에서 공격)은 즉사!</p>
+            </div>
+        </div>
+        
+        <div id="gameOverScreen" class="hidden">
+            <h1 id="winnerText">플레이어 1 승리!</h1>
+            <p id="statsText" style="margin-bottom: 20px;"></p>
+            <button onclick="restartGame()">다시 시작</button>
+        </div>
+        
+        <canvas id="gameCanvas" width="900" height="600"></canvas>
+        
+        <div id="controls">
+            <div style="display: flex; justify-content: space-around;">
+                <div>
+                    <strong style="color: #4a90e2;">플레이어 1</strong>
+                    <div class="control-row">이동: W A S D</div>
+                    <div class="control-row">공격: Space</div>
+                    <div class="control-row">슬라이딩: Shift</div>
+                </div>
+                <div>
+                    <strong style="color: #e74c3c;">플레이어 2</strong>
+                    <div class="control-row">이동: ↑ ← ↓ →</div>
+                    <div class="control-row">공격: Enter</div>
+                    <div class="control-row">슬라이딩: Ctrl (우측)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="src/js/main.js"></script>
+</body>
+</html>

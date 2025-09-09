@@ -1,0 +1,39 @@
+{
+  "dungeon": {
+    "name": "Dungeon Tileset",
+    "author": "Buch",
+    "license": "CC0",
+    "source": "https://opengameart.org/content/dungeon-tileset",
+    "tileSize": {
+      "width": 16,
+      "height": 16
+    },
+    "imagePath": "/assets/tilesets/dungeon_tiles.png",
+    "tiles": {
+      "floor": {
+        "stone": { "x": 0, "y": 0, "variants": 4 },
+        "dirt": { "x": 64, "y": 0, "variants": 3 },
+        "wood": { "x": 128, "y": 0, "variants": 2 }
+      },
+      "walls": {
+        "stone": { "x": 0, "y": 16, "variants": 8 },
+        "brick": { "x": 0, "y": 32, "variants": 6 }
+      },
+      "doors": {
+        "wooden": { "x": 32, "y": 80, "width": 16, "height": 16 },
+        "metal": { "x": 48, "y": 80, "width": 16, "height": 16 }
+      },
+      "decorations": {
+        "chest": { "x": 16, "y": 96, "width": 16, "height": 16 },
+        "barrel": { "x": 32, "y": 96, "width": 16, "height": 16 },
+        "table": { "x": 48, "y": 96, "width": 16, "height": 16 },
+        "chair": { "x": 64, "y": 96, "width": 16, "height": 16 }
+      },
+      "characters": {
+        "knight": { "x": 0, "y": 112, "width": 16, "height": 16 },
+        "mage": { "x": 16, "y": 112, "width": 16, "height": 16 },
+        "dwarf": { "x": 32, "y": 112, "width": 16, "height": 16 }
+      }
+    }
+  }
+}

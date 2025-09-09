@@ -1,0 +1,16 @@
+{
+    "dagger": {
+        "name": "단검",
+        "damage": 30,
+        "backstabDamage": 150,
+        "attackSpeed": 0.5,
+        "range": 50
+    },
+    "rifle": {
+        "name": "돌격소총",
+        "damage": 15,
+        "fireRate": 10,
+        "magazineSize": 30,
+        "reloadTime": 2.5
+    }
+}
